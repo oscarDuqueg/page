@@ -36,7 +36,6 @@ body
 header 
 {
   font-family: PressStart2P, sans-serif;
-  font-size: 240px;
   width: 80%;
   max-width: 1100px;
   margin: 0 auto;
@@ -74,7 +73,7 @@ padding: 40px 0;
 border-top: 1px solid #333333;
 }
 
-/* Títulos */
+/* Títulos de sección */
 h2 
 {
   font-family: PressStart2P, sans-serif;
@@ -82,7 +81,7 @@ h2
   margin-bottom: 30px;
 }
 
-/* Links*/
+/* Títulos de proyecto (son enlaces) */
 h3 
 {
   font-family: PressStart2P, sans-serif;
@@ -98,14 +97,6 @@ color: #bbbbbb;
 padding: 25px 0;
 }
 
-#projects article p {
-color: #888888;
-}
-
-#contact p {
-font-size: 18px;
-}
-
 #projects article img 
 {
     width: 50%;
@@ -116,28 +107,36 @@ font-size: 18px;
     border-radius: 8px;
 }
 
-/* Linkedin link*/
-h4 {
+/* ---- Clases de texto (antes eran h4, h5, h6 y h7) ---- */
+
+/* Texto de About Me */
+.about-text {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: large;
+  color: #c7c7c7;
+}
+
+/* Tecnología del proyecto (ej: Unity / 2D Game) */
+.tech {
+  color: #888888;
+}
+
+/* Descripción de proyectos */
+.description {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: large;
+  color: #eeeeee;
+}
+
+/* Contacto: enlace de LinkedIn */
+.contact-link {
   font-family: Arial, Helvetica, sans-serif;
   font-size: 25px;
 }
 
-/* Descripción de proyectos */
-h5 {
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: large;
-}
-
-/* Email */
-h6 {
+/* Contacto: email */
+.contact-email {
   font-family: Arial, Helvetica, sans-serif;
   font-size: 15px;
   color: #888888;
-}
-
-/* Subtítulo de about me*/
-h7 {
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: large;
-  color: #c7c7c7;
 }
